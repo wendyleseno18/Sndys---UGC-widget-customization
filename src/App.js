@@ -9,17 +9,17 @@ import UgcGallery from "./components/UgcGallery";
 
 function App() {
   //Instance ID
-  let InstanceId_Widget = "1185474";
+  let InstanceId_Widget = "1189150";
   let InstanceId_QA = "";
-  let InstanceId_SEO = "1185622";
+  let InstanceId_SEO = "";
   let InstanceId_Carousel = "";
-  let InstanceId_StarRating = "1185603";
+  let InstanceId_StarRating = "1189152";
   let InstanceId_PromotedProd = "";
   let InstanceId_UgcGallery = "";
   let InstanceId_ReviewsTab = "";
 
   //Product ID
-  let ProductId = "";
+  let ProductId = "8711426146558";
 
   //Clipboard text here.
   let ClipBoardHeading = "Follow these steps to add this";
